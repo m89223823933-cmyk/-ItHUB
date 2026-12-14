@@ -1,0 +1,792 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --black: #171411;
+    --brown: #4B352B;
+    --cream: #F4F0E9;
+    --beige: #DED4C6;
+    --white: #FFFFFF;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--black);
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input {
+    font-family: inherit;
+}
+
+.section-padding {
+    padding: 110px 8%;
+}
+
+h1, h2, h3 {
+    font-weight: 400;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+h1 em, h2 em {
+    font-weight: 400;
+    color: var(--brown);
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+
+/* HEADER */
+
+.header {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--cream);
+}
+
+.logo {
+    font-size: 29px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.logo span, .footer-logo span {
+    color: #A17B61;
+}
+
+.navigation {
+    display: flex;
+    gap: 35px;
+}
+
+.navigation a {
+    font-size: 12px;
+    transition: color 0.3s;
+}
+
+.navigation a:hover {
+    color: #A17B61;
+}
+
+.header-button {
+    border: 1px solid var(--black);
+    padding: 13px 20px;
+    font-size: 11px;
+    transition: 0.3s;
+}
+
+.header-button:hover {
+    background: var(--black);
+    color: var(--cream);
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 650px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--cream);
+}
+
+.hero-content {
+    padding: 100px 8% 50px 16%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.hero h1 {
+    font-size: clamp(55px, 6vw, 88px);
+    line-height: 1.05;
+    margin: 35px 0;
+}
+
+.hero-description {
+    max-width: 340px;
+    color: #77716B;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.primary-button {
+    background: var(--black);
+    color: white;
+    padding: 18px 25px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background: var(--brown);
+    transform: translateY(-3px);
+}
+
+.primary-button span {
+    margin-left: 25px;
+}
+
+.hero-note {
+    display: flex;
+    gap: 25px;
+    margin-top: auto;
+    padding-top: 60px;
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: #827B73;
+}
+
+.hero-image {
+    position: relative;
+    min-height: 650px;
+    overflow: hidden;
+}
+
+.hero-image img {
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    transition: transform 1s;
+}
+
+.hero-image:hover img {
+    transform: scale(1.04);
+}
+
+.image-label {
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    right: 30px;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+
+/* SECTION HEADINGS */
+
+.section-top {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 70px;
+}
+
+.section-number {
+    font-size: 10px;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+.small-line {
+    height: 1px;
+    background: #C8BEB2;
+    width: 100%;
+}
+
+
+/* ABOUT */
+
+.about {
+    background: #EAE3D9;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10%;
+    margin-bottom: 70px;
+}
+
+.about-title h2 {
+    font-size: clamp(45px, 5vw, 70px);
+    line-height: 1.15;
+}
+
+.about-text {
+    max-width: 480px;
+}
+
+.large-text {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.about-text > p:not(.large-text) {
+    font-size: 13px;
+    line-height: 2;
+    color: #77716B;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 30px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--black);
+    font-size: 12px;
+}
+
+.about-image {
+    height: 430px;
+    position: relative;
+    overflow: hidden;
+}
+
+.about-image img {
+    height: 100%;
+}
+
+.about-image-caption {
+    position: absolute;
+    bottom: 25px;
+    left: 30px;
+    color: white;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+
+/* COLLECTION */
+
+.collection {
+    background: var(--cream);
+}
+
+.collection-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 55px;
+}
+
+.collection-heading h2 {
+    font-size: clamp(40px, 5vw, 65px);
+}
+
+.collection-heading p {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #827B73;
+}
+
+.collection-count {
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    min-width: 0;
+}
+
+.product-image {
+    height: 390px;
+    position: relative;
+    overflow: hidden;
+    background: var(--beige);
+}
+
+.product-image img {
+    height: 100%;
+    transition: transform 0.7s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.06);
+}
+
+.product-tag {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: var(--cream);
+    padding: 8px 12px;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.product-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-top: 22px;
+}
+
+.product-category {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: #958779;
+}
+
+.product-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin: 10px 0;
+}
+
+.product-info p {
+    font-size: 11px;
+    color: #827B73;
+}
+
+.price {
+    font-size: 13px;
+    padding-top: 20px;
+}
+
+.collection-footer {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #D5CCC0;
+    margin-top: 65px;
+    padding-top: 20px;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #827B73;
+}
+
+
+/* PHILOSOPHY */
+
+.philosophy {
+    background: var(--black);
+    color: var(--cream);
+}
+
+.philosophy .small-line {
+    background: #514840;
+}
+
+.philosophy-content {
+    text-align: center;
+    padding: 40px 0 90px;
+}
+
+.philosophy-content .eyebrow {
+    color: #B49A83;
+}
+
+.philosophy-content h2 {
+    font-size: clamp(65px, 9vw, 115px);
+    line-height: 1.1;
+    margin: 30px 0;
+}
+
+.philosophy-content h2 em {
+    color: #B49A83;
+}
+
+.philosophy-description {
+    max-width: 420px;
+    margin: auto;
+    color: #B8AEA3;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+    border-top: 1px solid #514840;
+    padding-top: 40px;
+}
+
+.value-item span {
+    font-size: 11px;
+    color: #B49A83;
+}
+
+.value-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin: 25px 0 15px;
+}
+
+.value-item p {
+    font-size: 12px;
+    line-height: 1.9;
+    color: #B8AEA3;
+    max-width: 280px;
+}
+
+
+/* BANNER */
+
+.banner {
+    height: 600px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 0 12%;
+    overflow: hidden;
+    color: white;
+}
+
+.banner > img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+}
+
+.banner-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 11, 9, 0.48);
+}
+
+.banner-content {
+    position: relative;
+    z-index: 1;
+}
+
+.banner-content .eyebrow {
+    color: #D7C2AE;
+}
+
+.banner-content h2 {
+    font-size: clamp(65px, 9vw, 110px);
+    line-height: 1.05;
+    margin: 30px 0;
+}
+
+.banner-content h2 em {
+    color: #D7C2AE;
+}
+
+.light-button {
+    display: inline-block;
+    padding: 17px 25px;
+    background: var(--cream);
+    color: var(--black);
+    font-size: 11px;
+    transition: 0.3s;
+}
+
+.light-button:hover {
+    background: #D7C2AE;
+}
+
+.banner-caption {
+    position: absolute;
+    bottom: 30px;
+    right: 8%;
+    font-size: 9px;
+    letter-spacing: 2px;
+    z-index: 1;
+}
+
+
+/* CONTACT */
+
+.contact {
+    background: #EAE3D9;
+}
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12%;
+}
+
+.contact-title h2 {
+    font-size: clamp(45px, 5vw, 70px);
+    line-height: 1.2;
+    margin: 30px 0;
+}
+
+.contact-title > p:last-child {
+    max-width: 370px;
+    font-size: 13px;
+    line-height: 1.9;
+    color: #77716B;
+}
+
+.contact-form {
+    padding-top: 25px;
+}
+
+.contact-form label,
+.contact-details span {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.input-group {
+    display: flex;
+    border-bottom: 1px solid #8B7E70;
+    margin-top: 20px;
+}
+
+.input-group input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    padding: 15px 0;
+    font-size: 13px;
+}
+
+.input-group button {
+    border: none;
+    background: transparent;
+    font-size: 25px;
+    cursor: pointer;
+    padding: 0 10px;
+}
+
+.contact-form small {
+    display: block;
+    margin-top: 15px;
+    font-size: 9px;
+    color: #827B73;
+}
+
+.contact-details {
+    display: flex;
+    gap: 60px;
+    margin-top: 70px;
+}
+
+.contact-details div {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-details a {
+    font-size: 12px;
+}
+
+.contact-details a:hover {
+    text-decoration: underline;
+}
+
+
+/* FOOTER */
+
+.footer {
+    min-height: 130px;
+    background: var(--black);
+    color: var(--cream);
+    padding: 35px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-logo {
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.footer p,
+.footer > span,
+.back-to-top {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: #B8AEA3;
+}
+
+.back-to-top:hover {
+    color: white;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .navigation {
+        gap: 15px;
+    }
+
+    .header {
+        padding: 0 5%;
+    }
+
+    .header-button {
+        display: none;
+    }
+
+    .hero-content {
+        padding-left: 10%;
+    }
+
+    .product-image {
+        height: 300px;
+    }
+
+    .section-padding {
+        padding: 80px 6%;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .header {
+        height: auto;
+        padding: 20px 6%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .navigation {
+        width: 100%;
+        overflow-x: auto;
+        gap: 22px;
+        padding-bottom: 5px;
+    }
+
+    .navigation a {
+        white-space: nowrap;
+        font-size: 11px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content {
+        padding: 75px 8% 45px;
+        min-height: 550px;
+    }
+
+    .hero h1 {
+        font-size: 65px;
+    }
+
+    .hero-image {
+        min-height: 450px;
+    }
+
+    .hero-note {
+        margin-top: 50px;
+        flex-wrap: wrap;
+    }
+
+    .section-padding {
+        padding: 75px 7%;
+    }
+
+    .section-top {
+        margin-bottom: 45px;
+    }
+
+    .about-grid,
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .about-title h2,
+    .contact-title h2 {
+        font-size: 52px;
+    }
+
+    .about-image {
+        height: 300px;
+    }
+
+    .collection-heading {
+        align-items: flex-start;
+    }
+
+    .collection-count {
+        display: none;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .product-image {
+        height: 400px;
+    }
+
+    .collection-footer {
+        gap: 20px;
+        line-height: 1.8;
+    }
+
+    .philosophy-content {
+        padding: 20px 0 60px;
+    }
+
+    .philosophy-content h2 {
+        font-size: 75px;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .banner {
+        height: 500px;
+        padding: 0 8%;
+    }
+
+    .banner-content h2 {
+        font-size: 75px;
+    }
+
+    .contact-details {
+        gap: 35px;
+        flex-wrap: wrap;
+        margin-top: 50px;
+    }
+
+    .footer {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 40px 7%;
+    }
+
+}
